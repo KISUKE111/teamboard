@@ -1,0 +1,77 @@
+/* Only what Ant Design and inline styles cannot do: hover and keyboard focus. */
+
+body {
+  margin: 0;
+}
+
+/* The title of a project or task. The round arrow shows that it opens a page. */
+.title-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px;
+  margin: -6px -8px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.title-link-arrow {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(128, 128, 140, 0.18);
+}
+
+.title-link:hover {
+  background: rgba(128, 128, 140, 0.12);
+  text-decoration: underline;
+}
+
+.title-link:hover .title-link-arrow {
+  background: #ffd84d;
+  color: #23232b;
+}
+
+/* "Back to ..." looks like a button, because it is one step in the navigation. */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  padding: 8px 16px 8px 12px;
+  border-radius: 20px;
+  background: rgba(128, 128, 140, 0.18);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  background: #ffd84d;
+  color: #23232b;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.menu-link:hover {
+  background: rgba(128, 128, 140, 0.14);
+}
+
+.title-link:focus-visible,
+.back-link:focus-visible,
+.menu-link:focus-visible {
+  outline: 2px solid #4c7ef3;
+  outline-offset: 2px;
+}
